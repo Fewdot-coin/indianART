@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  background-color: #111;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background-color: #2b2b2b;
+  align-items: center;
+}
+
+.logo {
+  font-family: monospace;
+  font-weight: bold;
+  font-size: 18px;
+  color: orange;
+}
+
+.hero-image {
+  width: 90%;
+  max-width: 500px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 12px;
+}
+
+.card-section {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px 20px;
+}
+

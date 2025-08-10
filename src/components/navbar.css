@@ -1,0 +1,17 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 24px;       /* reduced padding */
+  background-color: #0d0d0d;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  height: 56px;             /* reduced height */
+}
+
+.navbar-logo {
+  font-size: 18px;          /* smaller font size */
+  font-weight: 600;
+  color: #a855f7;
+}
